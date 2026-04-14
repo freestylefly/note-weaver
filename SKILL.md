@@ -1,5 +1,5 @@
 ---
-name: note-weaver
+name: note-weaver-skill
 description: 笔记整理智能助手，碎片笔记结构化，知识图谱梳理。
 ---
 
